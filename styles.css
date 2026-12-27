@@ -429,6 +429,27 @@ nav ul a:hover {
     line-height: 175%;
 }
 
+#pd{
+    padding: 100px 100px;
+    font-size: 20px;
+    text-align: left;
+    font-family: "HelveticaRound", sans-serif;
+    color: var(--base-800);
+    font-weight: normal;
+    line-height: 175%;
+}
+
+
+#design{
+    padding: 100px 100px;
+    font-size: 20px;
+    text-align: left;
+    font-family: "HelveticaRound", sans-serif;
+    color: var(--base-800);
+    font-weight: normal;
+    line-height: 175%;
+}
+
 #simmons{
     padding: 100px 100px;
     font-size: 20px;
